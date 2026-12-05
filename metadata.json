@@ -1,0 +1,6 @@
+{
+  "name": "CiviNexa AI",
+  "description": "The Next Era of Civic Intelligence — AI-powered citizen service coordination, reusable Citizen Passport, deterministic Readiness Engine, and intelligent government administration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --cn-navy: #101C35;
+    --cn-teal: #12B8A6;
+    --cn-teal-dark: #0D8A7C;
+    --cn-gold: #E6B85C;
+    --cn-bg: #F4F7FA;
+    --cn-text: #1C2738;
+  }
+
+  body {
+    font-family: 'Public Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F4F7FA;
+    color: #1C2738;
+    line-height: 1.55;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #12B8A6;
+    outline-offset: 2px;
+  }
+}
+
+html.text-scale-large {
+  font-size: 112.5%;
+}
+
+html.text-scale-xlarge {
+  font-size: 125%;
+}
+
+html.high-contrast body {
+  background-color: #FFFFFF;
+  color: #090F1E;
+}
+
+html.high-contrast .border-slate-200,
+html.high-contrast .border-slate-300 {
+  border-color: #101C35;
+}
+
+html.high-contrast .text-slate-500,
+html.high-contrast .text-slate-600 {
+  color: #1C2738;
+}
+
+html.high-contrast .text-slate-400 {
+  color: #334155;
+}
+
+html.high-contrast button:focus-visible,
+html.high-contrast a:focus-visible,
+html.high-contrast input:focus-visible,
+html.high-contrast select:focus-visible,
+html.high-contrast textarea:focus-visible {
+  outline: 3px solid #E6B85C;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
